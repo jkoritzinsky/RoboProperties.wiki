@@ -45,3 +45,42 @@ The following sections of this file explain what nested properties each object n
  - *Optional*
  - The CAN ID of the Pneumatic Control Module the compressor is attached to.
  - If this is not supplied, it will default to the WPILib default (as of 2015, it is 0).
+### `RobotDrive` objects
+- `numWheels` field
+ - __Required__
+ - The number of wheels to create the `RobotDrive` instance with.
+ - Is either `2` or `4`.
+- If `numWheels` is 2
+ - `leftWheel` field
+ - __Required__
+ - The left wheel of the `RobotDrive`.
+ - Is a `SpeedController`, so it is loaded as a `SpeedController`
+  - See: `SpeedControler` objects section earlier in this page.
+ - `rightWheel` field
+ - __Required__
+ - The right wheel of the `RobotDrive`
+ - Is a `SpeedController`, so it is loaded as a `SpeedController`
+  - See: `SpeedControler` objects section earlier in this page.
+- If `numWheels` is 4
+ - `frontLeftWheel` field
+ - __Required__
+ - The front left wheel of the `RobotDrive`.
+ - Is a `SpeedController`, so it is loaded as a `SpeedController`
+  - See: `SpeedControler` objects section earlier in this page.
+ - `rearLeftWheel` field
+ - __Required__
+ - The rear left wheel of the `RobotDrive`.
+ - Is a `SpeedController`, so it is loaded as a `SpeedController`
+  - See: `SpeedControler` objects section earlier in this page.
+  - See: `SpeedControler` objects section earlier in this page.
+ - `frontRightWheel` field
+ - __Required__
+ - The front right wheel of the `RobotDrive`
+ - Is a `SpeedController`, so it is loaded as a `SpeedController`
+  - See: `SpeedControler` objects section earlier in this page.
+  - See: `SpeedControler` objects section earlier in this page.
+ - `rearRightWheel` field
+ - __Required__
+ - The rear right wheel of the `RobotDrive`
+ - Is a `SpeedController`, so it is loaded as a `SpeedController`
+  - See: `SpeedControler` objects section earlier in this page.
